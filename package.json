@@ -1,0 +1,28 @@
+{
+  "name": "wod-strava",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ajoute le WOD du jour de l'Athletic Club à tes séances Strava",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  },
+  "cloudflare": {
+    "bindings": {
+      "STRAVA_CLIENT_ID": {
+        "description": "L'ID du client de ton application API Strava (strava.com/settings/api)"
+      },
+      "STRAVA_CLIENT_SECRET": {
+        "description": "Le secret du client de ton application API Strava"
+      },
+      "SETUP_KEY": {
+        "description": "Une clé que tu inventes (au moins 20 lettres et chiffres), à noter : elle sert à relier ton compte Strava"
+      },
+      "STRAVA_KV": {
+        "description": "Stockage du jeton Strava (créé automatiquement)"
+      }
+    }
+  }
+}

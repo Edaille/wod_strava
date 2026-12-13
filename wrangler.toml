@@ -1,0 +1,11 @@
+name = "wod-strava"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Toutes les 15 minutes
+[triggers]
+crons = ["*/15 * * * *"]
+
+# Stockage du jeton Strava : créé automatiquement par le bouton « Deploy to Cloudflare »
+[[kv_namespaces]]
+binding = "STRAVA_KV"
