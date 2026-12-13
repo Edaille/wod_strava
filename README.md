@@ -18,7 +18,7 @@ site web et domaine du rappel : `localhost` pour l'instant. Note l'**ID du clien
 ### 2. Installer le script sur Cloudflare
 Clique sur le bouton (crée d'abord un compte Cloudflare gratuit si besoin) :
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/TON-UTILISATEUR/wod-strava)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Edaille/wod-strava)
 
 Cloudflare crée tout seul le script, son stockage et l'exécution toutes les 15 minutes.
 Il te demande trois valeurs :
